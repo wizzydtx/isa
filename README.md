@@ -1,6 +1,5 @@
 # isa
 BOM JOGO DAVID
-
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
