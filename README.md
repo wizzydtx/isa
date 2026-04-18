@@ -1,6 +1,6 @@
 # isa
-bom jogo 
-<!DOCTYPE html>
+bom jogo david 
+<!DOCTYPE html
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
@@ -18,7 +18,7 @@ bom jogo
       animation: bg 10s ease infinite;
     }
 
-    @keyframes bg {
+      @keyframes bg {
       0% {background-position: 0% 50%;}
       50% {background-position: 100% 50%;}
       100% {background-position: 0% 50%;}
@@ -104,7 +104,7 @@ bom jogo
     </p>
 
     <p>
-      O jogo é domingo ⚽, mas hoje é só calma e pensamento bom.
+     BOA SORTE, ESPERO QUE VOCÊS GANHE O JOGO!!!
     </p>
 
     <button onclick="document.getElementById('music').play()">
@@ -112,7 +112,7 @@ bom jogo
     </button>
   </div>
 
-  <!-- 🎵 Música (coloque seu arquivo aqui) -->
+  <!-- 🎵 Música (</html>starshopping.mp3) -->
   <audio id="music" loop>
     <source src="starshopping.mp3" type="audio/mpeg">
   </audio>
@@ -151,4 +151,4 @@ bom jogo
   </script>
 
 </body>
-</html>starshopping.mp3
+
