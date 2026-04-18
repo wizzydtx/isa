@@ -1,4 +1,4 @@
-# isa
+# DA ISA
 BOM JOGO DAVID
 <html lang="pt">
 <head>
@@ -98,8 +98,7 @@ BOM JOGO DAVID
     <h1>🌌 Star Shopping </h1>
 
     <p>
-      No silêncio da noite, tudo fica mais leve...  
-      como se as estrelas entendessem o que você sente 💫
+      preucure a paz no brilho das estrelas 💫
     </p>
 
     <p>
