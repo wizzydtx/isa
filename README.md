@@ -1,10 +1,10 @@
 # isa
-bom jogo david 
-<!DOCTYPE html
+BOM JOGO DAVID
+
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
-  <title>Star Shopping Vibe 🌌</title>
+  <title>Star Shopping 🌌</title>
 
   <style>
     body {
@@ -96,7 +96,7 @@ bom jogo david
 <body>
 
   <div class="card">
-    <h1>🌌 Star Shopping Vibe</h1>
+    <h1>🌌 Star Shopping </h1>
 
     <p>
       No silêncio da noite, tudo fica mais leve...  
